@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Functions Demonstration</title>
+</head>
+<body>
+  <h2>Demonstration of JavaScript Functions</h2>
+  <div id="output"></div>
+
+  <script>
+    // 1️⃣ Regular Function
+    function greet(name) {
+      return "Hello, " + name + "! 👋";
+    }
+
+    // 2️⃣ Arrow Function
+    const square = (num) => num * num;
+
+    // 3️⃣ Immediately Invoked Function Expression (IIFE)
+    (function() {
+      console.log("IIFE executed automatically!");
+    })();
+
+    // 4️⃣ Anonymous Function (used with setTimeout)
+    setTimeout(function() {
+      console.log("Anonymous function executed after 1 second!");
+    }, 1000);
+
+    // 5️⃣ Recursive Function
+    function factorial(n) {
+      if (n === 0 || n === 1) return 1;
+      return n * factorial(n - 1);
+    }
+
+    // Calling the functions
+    const message = greet("Kay");
+    const numSquare = square(6);
+    const factValue = factorial(5);
+
+    // Display output on webpage
+    document.getElementById("output").innerHTML = `
+      <b>1️⃣ Regular Function (greet):</b> ${message} <br>
+      <b>2️⃣ Arrow Function (square):</b> 6² = ${numSquare} <br>
+      <b>3️⃣ IIFE:</b> Check the console (Ctrl+Shift+I) <br>
+      <b>4️⃣ Anonymous Function:</b> Executes after 1 second (see console) <br>
+      <b>5️⃣ Recursive Function (factorial):</b> 5! = ${factValue}
+    `;
+  </script>
+</body>
+</html>
